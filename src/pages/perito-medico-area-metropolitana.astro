@@ -5,15 +5,14 @@ import CTASection from '../components/CTASection.astro';
 import { url } from '../utils/links';
 import { zonas } from '../data/zonas';
 
-const ciudadesConPagina = zonas;
+const ciudadesConPagina = zonas.filter((z) => z.grupo !== 'cataluna');
+const restoCataluna = zonas.filter((z) => z.grupo === 'cataluna');
 
 const ciudadesSinPagina = [
   'Rubí',
   'Castelldefels',
   'Gavà',
-  'Vilanova i la Geltrú',
   'Sant Feliu de Llobregat',
-  'Resto de Cataluña',
 ];
 
 const faqs = [
@@ -38,7 +37,7 @@ const faqs = [
 
 <Layout
   title="Perito Médico en el Área Metropolitana de Barcelona | Todas las Ciudades"
-  description="Servicio de perito médico en toda el área metropolitana de Barcelona: L'Hospitalet, Badalona, Sabadell, Terrassa, Cornellà, Mataró y el resto de Cataluña. Consulta telefónica."
+  description="Servicio de perito médico en toda el área metropolitana de Barcelona: L'Hospitalet, Badalona, Sabadell, Terrassa, Mataró, y en Girona, Tarragona y Lleida. Consulta telefónica."
 >
   <section class="bg-primary-950 py-16 lg:py-20 relative overflow-hidden">
     <div class="absolute inset-0 opacity-5">
@@ -71,6 +70,20 @@ const faqs = [
               {ciudadesConPagina.map(c => (
                 <a href={url(c.href)} class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-primary-200 hover:bg-primary-50 transition-colors group">
                   <svg class="w-5 h-5 text-accent-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+                  <span class="text-sm font-medium text-primary-900 group-hover:text-accent-600 transition-colors">Perito Médico en {c.nombre}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+
+          <div id="resto-de-cataluna">
+            <h2 class="font-heading text-2xl font-bold text-primary-900 mb-5">Resto de Cataluña</h2>
+            <p class="text-gray-600 leading-relaxed mb-6">
+              Fuera del área metropolitana también preparamos informes periciales y el perito ratifica en los tribunales de estas capitales:
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {restoCataluna.map(c => (
+                <a href={url(c.href)} class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-primary-200 hover:bg-primary-50 transition-colors group">
                   <span class="text-sm font-medium text-primary-900 group-hover:text-accent-600 transition-colors">Perito Médico en {c.nombre}</span>
                 </a>
               ))}

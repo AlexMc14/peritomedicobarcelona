@@ -1,0 +1,46 @@
+---
+import LocalLayout from '../layouts/LocalLayout.astro';
+---
+
+<LocalLayout
+  pageTitle="Perito Médico en Cerdanyola del Vallès y Ripollet"
+  description="Perito médico en Cerdanyola del Vallès y Ripollet: hospital de referencia Parc Taulí, accidentes en la C-58 y la AP-7, incapacidad con juicio en Sabadell."
+  city="Cerdanyola del Vallès y Ripollet"
+  cityShort="Cerdanyola"
+  intro="Para los vecinos de Cerdanyola y Ripollet, el hospital público de referencia es el Parc Taulí de Sabadell. Los asuntos civiles se ven en Cerdanyola, y las demandas de incapacidad o de accidente de trabajo, en la Sección de lo Social de Sabadell."
+  localContext="Cerdanyola del Vallès tiene 58.264 habitantes y Ripollet 39.773 (Idescat, 2025). Son dos perfiles distintos: Cerdanyola concentra actividad universitaria y científica alrededor de la UAB y del Parc de l'Alba, donde está el Sincrotrón ALBA, mientras que en Ripollet más de una de cada cinco afiliaciones asalariadas son de la industria (Idescat, 09/2026). Un informe pericial puede referirse tanto a personal de laboratorio, oficina y servicios como a accidentes en naves y talleres. Cerdanyola está atravesada por la C-58 y la AP-7, y un alcance en una retención puede causar un latigazo cervical que la aseguradora discuta. Un dato a tener en cuenta: aunque Barcelona está más cerca, la referencia hospitalaria pública es el Parc Taulí, no Vall d'Hebron, y eso determina dónde está la historia clínica."
+  hospitals={[
+    "Hospital Universitari Parc Taulí (Sabadell): del Consorci Corporació Sanitària Parc Taulí. Es la referencia de nueve municipios del Vallès Occidental Est, entre ellos Cerdanyola y Ripollet.",
+    "CAD Terrassa (calle Prat de la Riba): valora el grado de discapacidad, en niños y adultos, de todo el Vallès Occidental.",
+    "Oficinas CAISS del INSS más cercanas: Montcada i Reixac (paseo Jaume I) y Sabadell (calle Tres Creus).",
+  ]}
+  courts="El partido judicial de Cerdanyola del Vallès agrupa Badia, Barberà, Cerdanyola, Montcada i Reixac y Ripollet: allí se tramitan los accidentes de tráfico y las reclamaciones civiles. No tiene Sección de lo Social, así que las demandas de incapacidad permanente y de accidente de trabajo van a la Sección de lo Social del Tribunal de Instancia de Sabadell (avenida Francesc Macià, 34-36)."
+  faqs={[
+    {
+      question: 'Vivo en Ripollet y me atendieron en Vall d’Hebron, ¿es un problema para el informe?',
+      answer: 'No. El informe se hace con la documentación de todos los centros donde le atendieron. Solo cambia a quién se pide cada parte de la historia clínica: Vall d’Hebron es del ICS y el Parc Taulí, de un consorcio.',
+    },
+    {
+      question: 'Trabajo en un laboratorio del Parc de l’Alba, ¿puede ser enfermedad profesional?',
+      answer: 'Depende de la exposición y de si la enfermedad puede relacionarse con el trabajo. El informe pericial estudia las tareas, los productos manejados y la evolución médica para fundamentarlo.',
+    },
+    {
+      question: 'Tuve un alcance en la C-58, ¿qué necesito para reclamar las lesiones?',
+      answer: 'El informe de urgencias, el seguimiento médico y el atestado o parte amistoso. Con eso se valoran los días de lesión y las secuelas según el baremo de tráfico (Ley 35/2015) y se contrasta la oferta de la aseguradora.',
+    },
+  ]}
+  fuentes={[
+    { nombre: 'Idescat: El municipi en xifres, Cerdanyola del Vallès', url: 'https://www.idescat.cat/emex/?id=082665' },
+    { nombre: 'Idescat: El municipi en xifres, Ripollet', url: 'https://www.idescat.cat/emex/?id=081803' },
+    { nombre: 'Parc Taulí: Balanç social I3PT 2024 (área de referencia)', url: 'https://www.tauli.cat/institut/wp-content/uploads/2026/02/Balanc-social-I3PT-2024.pdf' },
+    { nombre: 'Generalitat: CAD Terrassa', url: 'https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=6234' },
+    { nombre: 'Ministerio de Justicia: partido judicial de Cerdanyola del Vallès', url: 'https://www.mjusticia.gob.es/documents/d/asset-library-280377/cerdanyola-del-valles' },
+    { nombre: 'BOE: Real Decreto 559/2026 (secciones de lo social)', url: 'https://www.boe.es/boe/dias/2026/07/09/pdfs/BOE-A-2026-14878.pdf' },
+    { nombre: 'Ajuntament de Cerdanyola: el Parc de l’Alba y el Sincrotró', url: 'https://www.cerdanyola.cat/turisme/el-parc-de-lalba-i-el-sincrotro' },
+    { nombre: 'Ajuntament de Cerdanyola: cómo llegar', url: 'https://www.cerdanyola.cat/turisme/com-arribar' },
+    { nombre: 'ICS: hospitales del Institut Català de la Salut', url: 'https://ics.gencat.cat/ca/Ciutadania/atencio-hospitalaria/' },
+    { nombre: 'BOE: Ley 35/2015, baremo de tráfico', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-10197' },
+    { nombre: 'Seguridad Social: oficinas del INSS (PDF)', url: 'https://www.seg-social.es/descarga/es/oficinasinssnuevo' },
+    { nombre: 'Justícia: directorio de sedes judiciales', url: 'https://justicia.gencat.cat/ca/ambits/administracio-de-justicia/directori-seus/resultats-jutjats-tribunals/' },
+  ]}
+/>

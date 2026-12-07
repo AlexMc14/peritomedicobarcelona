@@ -1,0 +1,46 @@
+---
+import LocalLayout from '../layouts/LocalLayout.astro';
+---
+
+<LocalLayout
+  pageTitle="Perito Médico en Santa Coloma de Gramenet"
+  description="Perito médico en Santa Coloma de Gramenet: casos del Hospital de l'Esperit Sant y de Can Ruti, accidentes de trabajo e incapacidad. Juicio laboral en Barcelona."
+  city="Santa Coloma de Gramenet"
+  cityShort="Santa Coloma"
+  intro="Si vive en Santa Coloma de Gramenet, su historia clínica estará en el Hospital de l'Esperit Sant o, si el caso fue grave, en Can Ruti. Los juicios civiles se celebran en la propia ciudad, pero los laborales van a la Ciutat de la Justícia de Barcelona."
+  localContext="Santa Coloma de Gramenet tiene 123.250 habitantes (Idescat, 2025) en muy poco territorio, y la mayor parte del empleo asalariado está en los servicios (Idescat, afiliación 09/2026). Si trabaja fuera del municipio, un accidente en el trayecto de casa al trabajo (por la C-31, la B-20, la C-58 o las rondas) puede ser un accidente in itinere, y conviene saber qué juzgado corresponde a cada reclamación. Una particularidad sanitaria importa en los casos de negligencia: la atención general la da un hospital concertado, l'Esperit Sant, y la de alta complejidad un hospital del ICS, Germans Trias i Pujol (Can Ruti), en Badalona. Si hubo traslado entre los dos, el informe tiene que analizar ambas asistencias por separado."
+  hospitals={[
+    "Hospital de l'Esperit Sant: de la Fundació Hospital de l'Esperit Sant, con convenio con el CatSalut.",
+    "Hospital Universitari Germans Trias i Pujol (Can Ruti, Badalona): del ICS y referencia de alta complejidad para Santa Coloma, Badalona y Sant Adrià.",
+    "CAD Badalona (avenida Marquès de Mont-roig): valora la discapacidad de los mayores de 16 años de Santa Coloma; los menores van al CAD Infantil de Barcelona.",
+    "Oficina CAISS del INSS en la calle Rafael Casanova, para trámites de incapacidad.",
+  ]}
+  courts="Santa Coloma de Gramenet es un partido judicial de un solo municipio: los procedimientos civiles, como un accidente de tráfico o una negligencia en la sanidad privada, se ven en su propio tribunal. En cambio, no tiene Sección de lo Social: las demandas de incapacidad permanente y de accidente de trabajo de sus vecinos van a la Sección de lo Social de Barcelona, en el edificio S de la Ciutat de la Justícia (Gran Via de les Corts Catalanes, 111)."
+  faqs={[
+    {
+      question: 'Me operaron en l’Esperit Sant y me derivaron a Can Ruti, ¿contra quién reclamo?',
+      answer: 'Depende de dónde estuvo el error. Son dos centros distintos, uno concertado y otro del ICS, y la vía de reclamación puede cambiar. El informe pericial analiza cada asistencia por separado para identificar dónde se apartó la atención de la buena práctica.',
+    },
+    {
+      question: 'Tuve el accidente yendo a trabajar a Barcelona, ¿es accidente de trabajo?',
+      answer: 'Si ocurrió en el trayecto habitual entre su casa y el trabajo, puede considerarse un accidente in itinere, con la consideración de accidente de trabajo. Si la mutua lo discute, el informe ayuda a relacionar las lesiones con ese accidente.',
+    },
+    {
+      question: '¿Dónde será mi juicio de incapacidad si vivo en Santa Coloma?',
+      answer: 'En la Sección de lo Social de Barcelona, en la Ciutat de la Justícia, porque Santa Coloma no tiene sección social propia. Allí comparece el perito si hay que ratificar el informe.',
+    },
+  ]}
+  fuentes={[
+    { nombre: 'Idescat: El municipi en xifres, Santa Coloma de Gramenet', url: 'https://www.idescat.cat/emex/?id=082457' },
+    { nombre: 'CatSalut: Fundació Hospital de l’Esperit Sant', url: 'https://catsalut.gencat.cat/ca/detalls/articles/Fundacio-Hospital-de-lEsperit-Sant' },
+    { nombre: 'Hospital Germans Trias i Pujol: área geográfica de atención', url: 'https://hospitalgermanstrias.cat/area-geografica-atencio' },
+    { nombre: 'Generalitat: CAD Badalona', url: 'https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=6239' },
+    { nombre: 'Ministerio de Justicia: partido judicial de Santa Coloma de Gramenet', url: 'https://www.mjusticia.gob.es/documents/d/asset-library-280377/santa-coloma-de-gramenet' },
+    { nombre: 'BOE: Real Decreto 559/2026 (secciones de lo social)', url: 'https://www.boe.es/boe/dias/2026/07/09/pdfs/BOE-A-2026-14878.pdf' },
+    { nombre: 'Ajuntament de Santa Coloma: cómo llegar', url: 'https://www.gramenet.cat/ciutat/com-arribar-hi/' },
+    { nombre: 'Generalitat: CAD Infantil de Barcelona', url: 'https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=6240' },
+    { nombre: 'Seguridad Social: oficinas del INSS (PDF)', url: 'https://www.seg-social.es/descarga/es/oficinasinssnuevo' },
+    { nombre: 'Justícia: directorio de sedes judiciales', url: 'https://justicia.gencat.cat/ca/ambits/administracio-de-justicia/directori-seus/resultats-jutjats-tribunals/' },
+    { nombre: 'BOE: Ley General de la Seguridad Social, art. 156 (accidente de trabajo e in itinere)', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a156' },
+  ]}
+/>

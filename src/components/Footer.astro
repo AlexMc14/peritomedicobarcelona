@@ -21,7 +21,9 @@ const empresa = [
 
 const local = [
   { name: 'Área Metropolitana', href: url(HUB_ZONAS) },
-  ...zonas.map((z) => ({ name: z.nombre, href: url(z.href) })),
+  ...zonas.filter((z) => z.grupo !== 'cataluna').map((z) => ({ name: z.nombre, href: url(z.href) })),
+  { name: 'Resto de Cataluña', href: url(`${HUB_ZONAS}#resto-de-cataluna`) },
+  ...zonas.filter((z) => z.grupo === 'cataluna').map((z) => ({ name: z.nombre, href: url(z.href) })),
   { name: 'Juzgado de lo Social', href: url('/perito-medico-juzgado-social-barcelona') },
   { name: 'Informe Urgente', href: url('/informe-pericial-urgente-barcelona') },
 ];
@@ -62,7 +64,7 @@ const local = [
 
       <!-- Local -->
       <div>
-        <h3 class="text-white font-semibold text-sm uppercase tracking-wider mb-5">Área Metropolitana</h3>
+        <h3 class="text-white font-semibold text-sm uppercase tracking-wider mb-5">Zonas</h3>
         <ul class="space-y-2">
           {local.map(l => (
             <li>

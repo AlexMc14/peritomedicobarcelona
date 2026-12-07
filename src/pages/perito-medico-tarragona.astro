@@ -1,0 +1,48 @@
+---
+import LocalLayout from '../layouts/LocalLayout.astro';
+---
+
+<LocalLayout
+  pageTitle="Perito Médico en Tarragona | Informe pericial y juicio"
+  description="Perito médico en Tarragona y el Camp: accidentes laborales en el polígono químico, tráfico en la AP-7 e incapacidad. Ratificación en Tarragona y Reus."
+  city="Tarragona"
+  cityShort="Tarragona"
+  intro="Para un caso en Tarragona o el Camp de Tarragona, el informe pericial se apoya en la historia clínica del Joan XXIII, el Santa Tecla o el Sant Joan de Reus, y el perito lo defiende en la Sección de lo Social de Tarragona o en la de Reus, según dónde viva usted."
+  localContext="Tarragona tiene 143.260 habitantes y el Tarragonès más de 279.000 (Idescat, 2025). Lo que distingue a esta zona son los polígonos químicos Sud y Nord, en funcionamiento desde 1960 y 1975. Un accidente o una enfermedad ligada a ese entorno (exposición a productos químicos, quemaduras, trabajo a turnos) exige demostrar el origen laboral cuando la mutua lo discute. A eso se suma la red de carreteras que confluye en la ciudad y el puerto: la AP-7, la A-7, la N-340 y la A-27. En estos casos el informe de parte sirve para acreditar la relación entre el trabajo o el accidente y la lesión, y para contrastar la valoración del médico forense de la División de Tarragona del Instituto de Medicina Legal de Cataluña."
+  hospitals={[
+    "Hospital Universitari Joan XXIII: del ICS (público) y hospital de referencia territorial del Camp de Tarragona.",
+    "Hospital Santa Tecla (Rambla Vella): de la Xarxa Santa Tecla, una agrupación de fundaciones sin ánimo de lucro integrada en la red pública.",
+    "Hospital Universitari Sant Joan de Reus: con contrato con el CatSalut (Salut Sant Joan de Reus-Baix Camp).",
+    "Servei d'Avaluacions Mèdiques del Camp de Tarragona (ICAM), en la avenida Ramón y Cajal: controla las bajas de la zona y de las Terres de l'Ebre.",
+    "CAD Tarragona (avenida Principat d'Andorra): valoración del grado de discapacidad para la provincia, salvo las Terres de l'Ebre.",
+  ]}
+  courts="Tarragona es partido judicial propio. Su Sección de lo Social del Tribunal de Instancia, en la avenida Roma, resuelve los asuntos laborales de los partidos de Tarragona, El Vendrell y Valls. Si usted vive en Reus o en el Priorat (partido de Falset), su demanda de incapacidad o de accidente de trabajo va a la Sección de lo Social de Reus, en la avenida Marià Fortuny. Los accidentes de tráfico y la negligencia en centros privados se tramitan por la vía civil o la penal, según el caso."
+  faqs={[
+    {
+      question: 'Trabajo en el polígono químico y la mutua dice que mi lesión no es laboral, ¿qué puedo hacer?',
+      answer: 'Existe un procedimiento ante el INSS para determinar si la contingencia es común o profesional. Un informe pericial que relacione la lesión o la enfermedad con las tareas y la exposición en su puesto es una prueba importante en ese procedimiento y en una posible demanda posterior.',
+    },
+    {
+      question: 'Vivo en Reus, ¿mi juicio es en Tarragona?',
+      answer: 'No necesariamente. Reus tiene su propia Sección de lo Social para los partidos de Reus y Falset. El perito ratifica el informe en la sede que lleve su caso.',
+    },
+    {
+      question: 'Me trataron en el Santa Tecla, ¿cambia algo respecto al Joan XXIII?',
+      answer: 'Son centros con titularidad distinta: el Joan XXIII es del ICS y el Santa Tecla pertenece a una red de fundaciones. Si se plantea una reclamación por negligencia, hay que dirigirla contra el centro donde ocurrió.',
+    },
+  ]}
+  fuentes={[
+    { nombre: 'Idescat: El municipi en xifres, Tarragona', url: 'https://www.idescat.cat/emex/?id=431482' },
+    { nombre: 'ICS: hospitales del Institut Català de la Salut', url: 'https://ics.gencat.cat/ca/Ciutadania/atencio-hospitalaria/' },
+    { nombre: 'Xarxa Santa Tecla: Hospital Santa Tecla', url: 'https://www.xarxatecla.cat/es/hospital-santa-tecla' },
+    { nombre: 'Generalitat: Servei d’Avaluacions Mèdiques al Camp de Tarragona', url: 'https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=12126' },
+    { nombre: 'Generalitat: CAD Tarragona', url: 'https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=6237' },
+    { nombre: 'Ajuntament de Tarragona: polígonos de actividad económica', url: 'https://www.tarragona.cat/invest-in-tarragona/fitxers/altres/pdf/tarragona.-poligons-dactivitat-economica-pae' },
+    { nombre: 'BOE: Real Decreto 559/2026 (secciones de lo social)', url: 'https://www.boe.es/boe/dias/2026/07/09/pdfs/BOE-A-2026-14878.pdf' },
+    { nombre: 'Justícia: Institut de Medicina Legal i Ciències Forenses de Catalunya', url: 'https://justicia.gencat.cat/ca/ambits/administracio-de-justicia/medicina-forense/imlcfc/' },
+    { nombre: 'Xarxa Santa Tecla: quiénes somos', url: 'https://www.xarxatecla.cat/en/qui-som' },
+    { nombre: 'CatSalut: contrato del Hospital Universitari Sant Joan de Reus', url: 'https://catsalut.gencat.cat/web/.content/minisite/catsalut/proveidors_professionals/contractacio_serveis_assistencials/registre_convenis_contractes/relacio/AES/Clausules-20230101-AES-SalutStJoanReusBCamp-HUStJoanReus-621200312-Q4300351F.pdf' },
+    { nombre: 'BOE: Real Decreto 1430/2009, art. 6 (determinación de la contingencia)', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2009-15022#a6' },
+    { nombre: 'Justícia: directorio de sedes judiciales', url: 'https://justicia.gencat.cat/ca/ambits/administracio-de-justicia/directori-seus/resultats-jutjats-tribunals/' },
+  ]}
+/>

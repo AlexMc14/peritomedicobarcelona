@@ -1,0 +1,41 @@
+---
+import LocalLayout from '../layouts/LocalLayout.astro';
+---
+
+<LocalLayout
+  pageTitle="Perito Médico en Vilanova i la Geltrú y el Garraf"
+  description="Perito médico en Vilanova i la Geltrú, Sitges y el Garraf: Hospital Sant Antoni Abat, accidentes en la C-32 y trabajo de temporada. Juicio laboral en Barcelona."
+  city="Vilanova i la Geltrú y el Garraf"
+  cityShort="Vilanova"
+  intro="En Vilanova, Sitges y el resto del Garraf, el hospital público está en Vilanova: el Sant Antoni Abat. Los juicios civiles se celebran en Vilanova y los laborales en Barcelona. El informe pericial se prepara con esa historia clínica y el perito lo defiende en la sede que corresponda."
+  localContext="Vilanova i la Geltrú tiene 71.305 habitantes y el Garraf algo más de 164.000 (Idescat, 2025). La comarca combina dos realidades: en Vilanova la industria pesa más que en el resto del Garraf (casi el 20 % del empleo asalariado), y en Sitges el turismo de congresos supone un tercio del negocio turístico. Si trabaja en la industria o en la hostelería de temporada, conviene saber cómo se acredita una lesión laboral y qué ocurre con la baja si el contrato termina. La C-32 y la AP-7, y la C-15 hacia el Penedès, son los accesos principales, y un accidente en el trayecto diario a Barcelona puede ser un accidente in itinere. El hospital lo gestiona el Consorci Sanitari Alt Penedès-Garraf, entidad pública creada en 2019."
+  hospitals={[
+    "Hospital Sant Antoni Abat (Vilanova): gestionado por el Consorci Sanitari Alt Penedès-Garraf, entidad pública.",
+    "CAD Badal (rambla Badal, Barcelona): valora la discapacidad de los mayores de 16 años del Garraf, que no tiene CAD propio; los menores van al CAD Infantil de Barcelona.",
+    "Oficina CAISS del INSS en la Rambla Principal de Vilanova, para trámites de incapacidad.",
+  ]}
+  courts="El partido judicial de Vilanova i la Geltrú comprende Canyelles, Castellet i la Gornal, Cubelles, Olivella, Sant Pere de Ribes, Sitges y Vilanova: allí se tramitan los accidentes de tráfico y las reclamaciones civiles. No tiene Sección de lo Social, por lo que las demandas de incapacidad permanente y de accidente de trabajo van a la Sección de lo Social de Barcelona, en el edificio S de la Ciutat de la Justícia."
+  faqs={[
+    {
+      question: 'Trabajo en hostelería en Sitges por temporada y me han dado el alta sin estar recuperado, ¿qué hago?',
+      answer: 'Reúna los informes de su médico y de los especialistas. Un informe pericial que describa sus limitaciones actuales y las relacione con su trabajo es la base para discutir el alta.',
+    },
+    {
+      question: 'Tuve un accidente en la C-32, ¿el juicio es en Vilanova o en Barcelona?',
+      answer: 'Depende de qué se reclame: las lesiones del accidente se reclaman por la vía civil (o la penal, según el caso) y, si además hay una incapacidad laboral, esa parte va a la Sección de lo Social de Barcelona. El perito puede comparecer en las dos sedes.',
+    },
+  ]}
+  fuentes={[
+    { nombre: 'Idescat: El municipi en xifres, Vilanova i la Geltrú', url: 'https://www.idescat.cat/emex/?id=083073' },
+    { nombre: 'CSAPG: Memoria anual 2025', url: 'https://www.csapg.cat/media/upload/arxius/memoria-2025/memoria-anual-csapg-2025.pdf' },
+    { nombre: 'Generalitat: CAD Badal', url: 'https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=6233' },
+    { nombre: 'Ministerio de Justicia: partido judicial de Vilanova i la Geltrú', url: 'https://www.mjusticia.gob.es/documents/d/asset-library-280377/vilanova-i-la-geltru' },
+    { nombre: 'BOE: Real Decreto 559/2026 (secciones de lo social)', url: 'https://www.boe.es/boe/dias/2026/07/09/pdfs/BOE-A-2026-14878.pdf' },
+    { nombre: 'Ajuntament de Sitges: turismo de congresos 2025', url: 'https://www.sitges.cat/actualitat/noticies/el-turisme-de-congressos-i-reunions-suposa-el-33-5-del-negoci-turistic-a-sitges' },
+    { nombre: 'Visit Vilanova: cómo llegar', url: 'https://visitvilanova.cat/organitzat/com-arribar/' },
+    { nombre: 'Generalitat: CAD Infantil de Barcelona', url: 'https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=6240' },
+    { nombre: 'Seguridad Social: oficinas del INSS (PDF)', url: 'https://www.seg-social.es/descarga/es/oficinasinssnuevo' },
+    { nombre: 'Justícia: directorio de sedes judiciales', url: 'https://justicia.gencat.cat/ca/ambits/administracio-de-justicia/directori-seus/resultats-jutjats-tribunals/' },
+    { nombre: 'BOE: Ley General de la Seguridad Social, art. 156 (accidente de trabajo e in itinere)', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a156' },
+  ]}
+/>
