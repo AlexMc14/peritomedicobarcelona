@@ -7,19 +7,18 @@ import LocalLayout from '../layouts/LocalLayout.astro';
   description="Perito médico en Vilanova i la Geltrú, Sitges y el Garraf: Hospital Sant Antoni Abat, accidentes en la C-32 y trabajo de temporada. Juicio laboral en Barcelona."
   city="Vilanova i la Geltrú y el Garraf"
   cityShort="Vilanova"
-  intro="En Vilanova, Sitges y el resto del Garraf, el hospital público es el Sant Antoni Abat. Los juicios civiles se celebran en Vilanova y los laborales en Barcelona. El informe pericial se prepara con esa historia clínica y el perito lo defiende en la sede que corresponda."
-  localContext="Vilanova i la Geltrú tiene 71.305 habitantes y el Garraf algo más de 164.000 (Idescat, 2025). La comarca combina dos realidades: en Vilanova la industria pesa más que en el resto del Garraf (casi el 20 % del empleo asalariado), y en Sitges el turismo de congresos supone un tercio del negocio turístico. Eso genera casos de accidentes en la industria y de trabajadores de hostelería con contratos de temporada, que a menudo no saben si les corresponde la incapacidad temporal o qué ocurre con la baja cuando termina el contrato. La C-32 y la C-31 por la costa y la C-15 hacia el Penedès concentran el tráfico, y muchos vecinos que trabajan en Barcelona sufren accidentes in itinere en esos trayectos. El hospital lo gestiona el Consorci Sanitari Alt Penedès-Garraf, que sustituyó en 2019 al antiguo Consorci Sanitari del Garraf, un dato que conviene tener en cuenta al pedir historias clínicas antiguas."
+  intro="En Vilanova, Sitges y el resto del Garraf, el hospital público de referencia está en Vilanova: el Sant Antoni Abat. Los juicios civiles se celebran en Vilanova y los laborales en Barcelona. El informe pericial se prepara con esa historia clínica y el perito lo defiende en la sede que corresponda."
+  localContext="Vilanova i la Geltrú tiene 71.305 habitantes y el Garraf algo más de 164.000 (Idescat, 2025). La comarca combina dos realidades: en Vilanova la industria pesa más que en el resto del Garraf (casi el 20 % del empleo asalariado), y en Sitges el turismo de congresos supone un tercio del negocio turístico. Si trabaja en la industria o en la hostelería de temporada, conviene saber cómo se acredita una lesión laboral y qué ocurre con la baja si el contrato termina. La C-32 y la C-31 por la costa y la C-15 hacia el Penedès concentran el tráfico, y un accidente en el trayecto diario a Barcelona puede ser un accidente in itinere. El hospital lo gestiona el Consorci Sanitari Alt Penedès-Garraf, que sustituyó en 2019 al antiguo Consorci Sanitari del Garraf, un dato que conviene tener en cuenta al pedir historias clínicas antiguas."
   hospitals={[
     "Hospital Sant Antoni Abat (calle Sant Josep, Vilanova): gestionado por el Consorci Sanitari Alt Penedès-Garraf, entidad pública. La historia clínica, también la anterior a 2019, se pide al consorcio.",
-    "Hospital Residència Sant Camil (Sant Pere de Ribes): del mismo consorcio, con atención sociosanitaria y de convalecencia.",
     "CAD Badal (rambla Badal, Barcelona): valora la discapacidad de los mayores de 16 años del Garraf, que no tiene CAD propio; los menores van al CAD Infantil de Barcelona.",
     "Oficina CAISS del INSS en la Rambla Principal de Vilanova, para trámites de incapacidad.",
   ]}
   courts="El partido judicial de Vilanova i la Geltrú comprende Canyelles, Castellet i la Gornal, Cubelles, Olivella, Sant Pere de Ribes, Sitges y Vilanova: allí se tramitan los accidentes de tráfico y las reclamaciones civiles. No tiene Sección de lo Social, por lo que las demandas de incapacidad permanente y de accidente de trabajo van a la Sección de lo Social de Barcelona, en el edificio S de la Ciutat de la Justícia."
   faqs={[
     {
-      question: 'Trabajo en hostelería en Sitges por temporada, ¿qué pasa con mi baja si se acaba el contrato?',
-      answer: 'La incapacidad temporal no se pierde automáticamente al terminar el contrato, pero cambia quién la paga y cómo se controla. Si después le dan el alta sin estar recuperado, un informe pericial ayuda a impugnarla.',
+      question: 'Trabajo en hostelería en Sitges por temporada y me han dado el alta sin estar recuperado, ¿qué hago?',
+      answer: 'Reúna los informes de su médico y de los especialistas. Un informe pericial que describa sus limitaciones actuales y las relacione con su trabajo es la base para discutir el alta, sea cual sea la situación de su contrato.',
     },
     {
       question: 'Mi historia clínica es de antes de 2019, cuando existía el Consorci Sanitari del Garraf, ¿a quién la pido?',
@@ -27,7 +26,7 @@ import LocalLayout from '../layouts/LocalLayout.astro';
     },
     {
       question: 'Tuve un accidente en la C-32, ¿el juicio es en Vilanova o en Barcelona?',
-      answer: 'Una reclamación civil por las lesiones de un accidente de tráfico se presenta, en general, en el partido judicial que corresponda, como Vilanova. Si además se reclama una incapacidad laboral, esa parte va a la Sección de lo Social de Barcelona. El perito puede comparecer en las dos sedes.',
+      answer: 'Depende de qué se reclame: las lesiones del accidente se reclaman por la vía civil y, si además hay una incapacidad laboral, esa parte va a la Sección de lo Social de Barcelona. El perito puede comparecer en las dos sedes.',
     },
   ]}
   fuentes={[
@@ -37,7 +36,6 @@ import LocalLayout from '../layouts/LocalLayout.astro';
     { nombre: 'Ministerio de Justicia: partido judicial de Vilanova i la Geltrú', url: 'https://www.mjusticia.gob.es/documents/d/asset-library-280377/vilanova-i-la-geltru' },
     { nombre: 'BOE: Real Decreto 559/2026 (secciones de lo social)', url: 'https://www.boe.es/boe/dias/2026/07/09/pdfs/BOE-A-2026-14878.pdf' },
     { nombre: 'Ajuntament de Sitges: turismo de congresos 2025', url: 'https://www.sitges.cat/actualitat/noticies/el-turisme-de-congressos-i-reunions-suposa-el-33-5-del-negoci-turistic-a-sitges' },
-    { nombre: 'BOE: Ley General de la Seguridad Social, art. 283 (incapacidad temporal y extinción del contrato)', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a283' },
     { nombre: 'Visit Vilanova: cómo llegar', url: 'https://visitvilanova.cat/organitzat/com-arribar/' },
   ]}
 />
