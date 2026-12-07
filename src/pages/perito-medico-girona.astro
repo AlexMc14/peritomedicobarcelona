@@ -1,0 +1,47 @@
+---
+import LocalLayout from '../layouts/LocalLayout.astro';
+---
+
+<LocalLayout
+  pageTitle="Perito Médico en Girona | Informe pericial y ratificación"
+  description="Perito médico en Girona: informes de daño corporal, negligencia e incapacidad, con ratificación en la Sección Social de Girona. Primera valoración por teléfono."
+  city="Girona"
+  cityShort="Girona"
+  intro="Si vive en Girona o en el Gironès y necesita un informe pericial médico, lo elaboramos con la historia clínica de su hospital (normalmente el Trueta o el Santa Caterina) y, si el caso llega a juicio, el perito ratifica el informe en los tribunales de Girona."
+  localContext="Girona tiene 108.352 habitantes y el Gironès casi 209.000 (Idescat, 2025). Más del 90 % del empleo de la ciudad está en los servicios, y el Ayuntamiento señala como sectores estratégicos el turismo, el comercio y la industria alimentaria. Por eso muchos casos son de trabajadores de hostelería y comercio: lesiones de espalda y hombro por sobreesfuerzo, caídas en el puesto de trabajo y bajas que la mutua da por cerradas antes de tiempo. La otra fuente habitual de lesiones es la carretera: la AP-7, la N-II, la C-25 (Eix Transversal) y la C-65 confluyen en el área urbana. En los accidentes de tráfico, el informe del perito de parte sirve para contrastar la valoración de la aseguradora y la del médico forense, que en la provincia depende de la División de Girona del Instituto de Medicina Legal de Cataluña."
+  hospitals={[
+    "Hospital Universitari de Girona Dr. Josep Trueta: del ICS (público) y hospital de referencia de toda la región sanitaria. La historia clínica se pide al propio ICS.",
+    "Hospital Santa Caterina (Salt): gestionado por el Institut d'Assistència Sanitària, empresa pública de la Generalitat. Es la referencia del sur del Gironès y la Selva interior.",
+    "Servei d'Avaluacions Mèdiques de Girona (ICAM), en la calle Santa Clara: valora las bajas laborales y las propuestas de alta de la zona.",
+    "CAD Girona (plaza Pompeu Fabra): centro de valoración del grado de discapacidad para la ciudad y las comarcas.",
+  ]}
+  courts="Girona es partido judicial propio y cuenta con su Sección de lo Social del Tribunal de Instancia (antes, Juzgados de lo Social), con sede en la plaza Josep Maria Lidón Corbí. Esa sección resuelve las demandas de incapacidad permanente y de accidente de trabajo de casi toda la provincia; Figueres tiene la suya para el Alt Empordà. Los accidentes de tráfico y las reclamaciones por negligencia en la sanidad privada van a la vía civil del mismo tribunal."
+  faqs={[
+    {
+      question: '¿Tengo que viajar a Barcelona para el informe si vivo en Girona?',
+      answer: 'La valoración inicial, el envío de la historia clínica y el seguimiento se hacen por teléfono y correo. Solo la exploración médica presencial, cuando el informe la necesita, requiere una cita; si el desplazamiento le resulta difícil, lo estudiamos caso por caso.',
+    },
+    {
+      question: '¿El perito puede ratificar el informe en los tribunales de Girona?',
+      answer: 'Sí. Cuando el procedimiento lo requiere, el perito comparece en la Sección de lo Social o en la sala civil de Girona que lleve su caso para defender el informe ante el juez.',
+    },
+    {
+      question: 'Me atendieron en el Trueta tras un accidente, ¿cómo consigo el informe médico?',
+      answer: 'Como es un hospital del ICS, la copia de la historia clínica se solicita al servicio de atención a la ciudadanía del propio hospital. Con ese documento y los informes de urgencias y rehabilitación podemos valorar el caso.',
+    },
+    {
+      question: 'El Servei d’Avaluacions Mèdiques de Girona ha propuesto mi alta, ¿qué hago?',
+      answer: 'Puede presentar alegaciones aportando informes que demuestren que sigue sin poder trabajar. Un informe pericial que describa sus limitaciones y las relacione con su puesto refuerza esas alegaciones y la posible demanda posterior.',
+    },
+  ]}
+  fuentes={[
+    { nombre: 'Idescat: El municipi en xifres, Girona', url: 'https://www.idescat.cat/emex/?id=170792' },
+    { nombre: 'ICS: hospitales del Institut Català de la Salut', url: 'https://ics.gencat.cat/ca/Ciutadania/atencio-hospitalaria/' },
+    { nombre: 'IAS: Hospital Santa Caterina', url: 'https://www.ias.cat/ca/contingut/hospital/571' },
+    { nombre: 'Generalitat: Servei d’Avaluacions Mèdiques a Girona', url: 'https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=12124' },
+    { nombre: 'Generalitat: CAD Girona', url: 'https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=6235' },
+    { nombre: 'BOE: Real Decreto 559/2026 (secciones de lo social)', url: 'https://www.boe.es/boe/dias/2026/07/09/pdfs/BOE-A-2026-14878.pdf' },
+    { nombre: 'Justícia: Institut de Medicina Legal i Ciències Forenses de Catalunya', url: 'https://justicia.gencat.cat/ca/ambits/administracio-de-justicia/medicina-forense/imlcfc/' },
+    { nombre: 'Ajuntament de Girona: Pla de Promoció Econòmica 2022-2026', url: 'https://web.girona.cat/documents/20147/154626/Pla-Promocio-22-26.pdf' },
+  ]}
+/>

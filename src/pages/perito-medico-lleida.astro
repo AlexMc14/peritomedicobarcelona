@@ -1,0 +1,43 @@
+---
+import LocalLayout from '../layouts/LocalLayout.astro';
+---
+
+<LocalLayout
+  pageTitle="Perito Médico en Lleida | Informe pericial y juicio"
+  description="Perito médico en Lleida y el Segrià: accidentes en el campo y la industria agroalimentaria, tráfico en la A-2 e incapacidad. Ratificación en Lleida."
+  city="Lleida"
+  cityShort="Lleida"
+  intro="En Lleida, un caso pericial suele partir de la historia clínica del Arnau de Vilanova o del Santa Maria, y cualquier demanda laboral de la provincia termina en la Sección de lo Social de Lleida, donde el perito ratifica el informe si hay juicio."
+  localContext="Lleida tiene 147.369 habitantes y el Segrià más de 221.000 (Idescat, 2025). El Segrià suma 2.765 autónomos agrarios según Idescat, y alrededor del campo se ha desarrollado una industria agroalimentaria con su propio parque científico, Agrobiotech, en Gardeny. Los casos típicos de ese entorno son las caídas desde escaleras y remolques en la recogida de fruta, atrapamientos con maquinaria, lesiones por movimientos repetitivos en centrales hortofrutícolas y mataderos, y autónomos del campo que no saben cómo pedir la incapacidad. En la carretera, la A-2, la AP-2, la N-240 y la A-22 cruzan el área de Lleida. El médico forense que valora las lesiones en los juicios depende de la División de Lleida del Instituto de Medicina Legal de Cataluña, con sede en el mismo edificio judicial."
+  hospitals={[
+    "Hospital Universitari Arnau de Vilanova: del ICS (público) y hospital de referencia de toda la región sanitaria de Lleida.",
+    "Hospital Universitari de Santa Maria: gestionado por Gestió de Serveis Sanitaris (GSS), empresa pública adscrita al CatSalut; la historia clínica se pide a GSS, no al ICS.",
+    "Servei d'Avaluacions Mèdiques de Lleida i Alt Pirineu i Aran (ICAM), en la calle Onofre Cerveró: bajas laborales y propuestas de alta de la zona.",
+    "CAD Lleida (avenida del Segre): valoración del grado de discapacidad.",
+  ]}
+  courts="Lleida es partido judicial propio y su Sección de lo Social del Tribunal de Instancia tiene jurisdicción en toda la provincia: allí se ven todas las demandas de incapacidad permanente y accidente de trabajo, tanto si vive en la ciudad como en el Pirineo. La sede, en la calle Canyeret, comparte edificio con la División de Lleida del Instituto de Medicina Legal. Los accidentes de tráfico y la negligencia en la sanidad privada van a la vía civil."
+  faqs={[
+    {
+      question: 'Soy autónomo agrario y me he lesionado, ¿puedo pedir la incapacidad?',
+      answer: 'Sí, si está dado de alta y cumple los requisitos de cotización. La diferencia está en cómo se acredita el puesto: un informe pericial que describa las tareas reales del campo y por qué la lesión las impide es clave cuando no hay una empresa que lo certifique.',
+    },
+    {
+      question: 'Vivo en el Pirineo, ¿mi juicio también es en Lleida?',
+      answer: 'Sí. La Sección de lo Social de Lleida es la única de la provincia, así que el juicio laboral será en la calle Canyeret aunque viva en otra comarca. El perito comparece allí si hace falta ratificar el informe.',
+    },
+    {
+      question: 'Me atendieron en el Santa Maria, ¿a quién pido la historia clínica?',
+      answer: 'A Gestió de Serveis Sanitaris, que gestiona el hospital. Si después le trataron en el Arnau de Vilanova, esa parte se pide al ICS. Conviene reunir las dos para que el informe tenga toda la evolución.',
+    },
+  ]}
+  fuentes={[
+    { nombre: 'Idescat: El municipi en xifres, Lleida', url: 'https://www.idescat.cat/emex/?id=251207' },
+    { nombre: 'ICS: hospitales del Institut Català de la Salut', url: 'https://ics.gencat.cat/ca/Ciutadania/atencio-hospitalaria/' },
+    { nombre: 'GSS: Hospital Universitari de Santa Maria', url: 'https://www.gss.cat/ca/node/31855' },
+    { nombre: 'Generalitat: Servei d’Avaluacions Mèdiques a Lleida', url: 'https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=12125' },
+    { nombre: 'Generalitat: CAD Lleida', url: 'https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=6236' },
+    { nombre: 'Paeria: Parc Científic i Tecnològic Agroalimentari', url: 'https://www.paeria.cat/ca/ciutat/directori/parc-cientific-i-tecnologic-agroalimentari-de' },
+    { nombre: 'BOE: Real Decreto 559/2026 (secciones de lo social)', url: 'https://www.boe.es/boe/dias/2026/07/09/pdfs/BOE-A-2026-14878.pdf' },
+    { nombre: 'Justícia: Institut de Medicina Legal i Ciències Forenses de Catalunya', url: 'https://justicia.gencat.cat/ca/ambits/administracio-de-justicia/medicina-forense/imlcfc/' },
+  ]}
+/>

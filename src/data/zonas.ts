@@ -3,7 +3,7 @@
 export interface Zona {
   nombre: string;
   href: string;
-  grupo: 'barcelona' | 'metropolitana';
+  grupo: 'barcelona' | 'metropolitana' | 'cataluna';
 }
 
 export const zonas: Zona[] = [
@@ -21,6 +21,12 @@ export const zonas: Zona[] = [
   { nombre: 'Viladecans', href: '/perito-medico-viladecans/', grupo: 'metropolitana' },
   { nombre: 'Granollers', href: '/perito-medico-granollers/', grupo: 'metropolitana' },
   { nombre: 'Mollet del Vallès', href: '/perito-medico-mollet/', grupo: 'metropolitana' },
+  { nombre: 'Santa Coloma de Gramenet', href: '/perito-medico-santa-coloma-gramenet/', grupo: 'metropolitana' },
+  { nombre: 'Cerdanyola del Vallès y Ripollet', href: '/perito-medico-cerdanyola/', grupo: 'metropolitana' },
+  { nombre: 'Vilanova i la Geltrú y el Garraf', href: '/perito-medico-vilanova-garraf/', grupo: 'metropolitana' },
+  { nombre: 'Girona', href: '/perito-medico-girona/', grupo: 'cataluna' },
+  { nombre: 'Tarragona', href: '/perito-medico-tarragona/', grupo: 'cataluna' },
+  { nombre: 'Lleida', href: '/perito-medico-lleida/', grupo: 'cataluna' },
 ];
 
 export const HUB_ZONAS = '/perito-medico-area-metropolitana/';
