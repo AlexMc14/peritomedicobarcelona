@@ -72,7 +72,7 @@ const hermanas = post ? posts.filter((p) => p.servicio === post.servicio && p.hr
           <div class="bg-accent-50 rounded-2xl p-7 border border-accent-100 sticky top-8">
             <h3 class="font-heading text-lg font-semibold text-primary-900 mb-3">Valoración telefónica</h3>
             <p class="text-sm text-gray-600 leading-relaxed mb-5">
-              Analizamos su caso sin compromiso.
+              Analizamos su caso y le orientamos.
             </p>
             <a href={url('/contacto')} class="block w-full text-center px-6 py-3 bg-accent-500 hover:bg-accent-600 text-white font-semibold rounded-xl transition-colors text-sm">
               Solicitar valoración
@@ -83,7 +83,6 @@ const hermanas = post ? posts.filter((p) => p.servicio === post.servicio && p.hr
             <h3 class="font-heading text-base font-semibold text-primary-900 mb-4">Relacionado</h3>
             <ul class="space-y-2.5">
               {servicio && <li><a href={url(servicio.href)} class="text-sm text-gray-600 hover:text-primary-900 transition-colors">{servicio.nombre}</a></li>}
-              {servicio?.landing && <li><a href={url(servicio.landing.href)} class="text-sm text-gray-600 hover:text-primary-900 transition-colors">{servicio.landing.nombre}</a></li>}
               {hermanas.map((p) => (
                 <li><a href={url(p.href)} class="text-sm text-gray-600 hover:text-primary-900 transition-colors">{p.titulo}</a></li>
               ))}

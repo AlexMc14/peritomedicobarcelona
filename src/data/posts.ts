@@ -1,5 +1,5 @@
 // Registro único de guías y artículos. Alimenta el índice del blog y los relacionados de cada
-// post (su servicio hub, la landing de consulta del servicio y las guías hermanas del mismo hub).
+// post (su servicio hub y las guías hermanas del mismo hub).
 export interface Post {
   titulo: string;
   href: string;

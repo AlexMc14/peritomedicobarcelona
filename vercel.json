@@ -3,5 +3,52 @@
   "outputDirectory": "dist",
   "installCommand": "npm install",
   "framework": "astro",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/perito-medico-consulta-gratuita/",
+      "destination": "/contacto/",
+      "permanent": true
+    },
+    {
+      "source": "/negligencia-medica-consulta-gratuita/",
+      "destination": "/servicios/negligencia-medica/",
+      "permanent": true
+    },
+    {
+      "source": "/valoracion-dano-corporal-gratuita/",
+      "destination": "/servicios/valoracion-dano-corporal/",
+      "permanent": true
+    },
+    {
+      "source": "/incapacidad-permanente-consulta-gratuita/",
+      "destination": "/servicios/incapacidad-laboral/",
+      "permanent": true
+    },
+    {
+      "source": "/revision-alta-medica-gratuita/",
+      "destination": "/servicios/impugnacion-alta-medica/",
+      "permanent": true
+    },
+    {
+      "source": "/accidente-trabajo-gratuita/",
+      "destination": "/servicios/accidente-trabajo/",
+      "permanent": true
+    },
+    {
+      "source": "/valoracion-discapacidad-gratuita/",
+      "destination": "/servicios/discapacidad/",
+      "permanent": true
+    },
+    {
+      "source": "/determinacion-contingencia-gratuita/",
+      "destination": "/servicios/determinacion-contingencia/",
+      "permanent": true
+    },
+    {
+      "source": "/segunda-opinion-medico-legal-gratuita/",
+      "destination": "/servicios/segunda-opinion-medico-legal/",
+      "permanent": true
+    }
+  ]
 }
