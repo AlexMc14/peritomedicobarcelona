@@ -32,7 +32,6 @@ const padre = ruta.startsWith('/especialidades/')
     ? { nombre: 'Para Abogados', href: '/para-abogados/' }
     : { nombre: 'Servicios', href: '/servicios/' };
 const servicio = servicioPorHref(ruta);
-const landing = servicio?.landing;
 // Fuentes: las del servicio en servicios.ts; especialidades y abogados, las genéricas de su grupo
 const claves: ClaveFuente[] = servicio?.fuentes
   ?? (ruta.startsWith('/especialidades/') ? ['ley35', 'lgss', 'lec'] : ['lec', 'lrjs', 'cgpj']);
@@ -125,17 +124,10 @@ const guias = posts.filter((p) => p.servicio === ruta);
 
         <!-- Sidebar -->
         <div class="space-y-6">
-          {landing && (
-            <div class="bg-primary-50 rounded-2xl p-7 border border-primary-100">
-              <h3 class="font-heading text-base font-semibold text-primary-900 mb-2">¿Prefiere una respuesta rápida?</h3>
-              <p class="text-sm text-gray-600 leading-relaxed mb-4">Cuéntenos su caso por teléfono y le decimos si tiene recorrido.</p>
-              <a href={url(landing.href)} class="text-sm font-semibold text-accent-600 hover:text-accent-700">{landing.nombre} →</a>
-            </div>
-          )}
           <div class="bg-accent-50 rounded-2xl p-7 border border-accent-100">
             <h3 class="font-heading text-lg font-semibold text-primary-900 mb-3">Valoración telefónica</h3>
             <p class="text-sm text-gray-600 leading-relaxed mb-5">
-              Analizamos su caso sin compromiso.
+              Analizamos su caso y le orientamos.
             </p>
             <a href={url('/contacto')} class="block w-full text-center px-6 py-3 bg-accent-500 hover:bg-accent-600 text-white font-semibold rounded-xl transition-colors text-sm">
               Solicitar valoración
